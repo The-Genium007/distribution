@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "versions": [
+    {
+      "version": "0.2.0-dev.22",
+      "canal": "dev",
+      "image": "ghcr.io/the-genium007/tessera-server",
+      "empreinte": "sha256:bd30d6ddf5ad67efe47e118ea386cbf5ccf7bb18cb67668707db3f47ae8f32dd",
+      "protocole": 2,
+      "modset": "0.2.0-dev.22",
+      "migration": 43,
+      "net_a1": false,
+      "securite": false,
+      "notes": "https://github.com/The-Genium007/tessera-core/releases/tag/server-v0.2.0-dev.22",
+      "publiee_le": "2026-11-14T18:31:50Z",
+      "retiree": false
+    },
+    {
+      "version": "0.2.0-pts.20",
+      "canal": "playtest",
+      "image": "ghcr.io/the-genium007/tessera-server",
+      "empreinte": "sha256:bd30d6ddf5ad67efe47e118ea386cbf5ccf7bb18cb67668707db3f47ae8f32dd",
+      "protocole": 2,
+      "modset": "0.2.0-pts.20",
+      "migration": 43,
+      "net_a1": false,
+      "securite": false,
+      "notes": "https://github.com/The-Genium007/tessera-core/releases/tag/server-v0.2.0-pts.20",
+      "publiee_le": "2026-11-14T18:35:43Z",
+      "retiree": false
+    },
+    {
+      "version": "0.2.0-dev.23",
+      "canal": "dev",
+      "image": "ghcr.io/the-genium007/tessera-server",
+      "empreinte": "sha256:3560b5a938b10460d3f63dbd3c975164525cee81ab7a174da09f2e71e4309792",
+      "protocole": 2,
+      "modset": "0.2.0-dev.23",
+      "migration": 64,
+      "net_a1": true,
+      "securite": false,
+      "notes": "https://github.com/The-Genium007/tessera-core/releases/tag/server-v0.2.0-dev.23",
+      "publiee_le": "2026-11-30T12:58:50Z",
+      "retiree": false
+    }
+  ]
+}
