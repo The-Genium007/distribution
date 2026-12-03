@@ -1,19 +1,19 @@
 {
-  "version": "1.4.0",
-  "notes": "TesseraSynth Launcher 1.4.0 signed stable updater release.",
-  "pub_date": "2026-12-03T09:12:38.701Z",
+  "version": "1.4.1",
+  "notes": "TesseraSynth Launcher 1.4.1 signed stable updater release.",
+  "pub_date": "2026-12-03T15:51:11.158Z",
   "platforms": {
     "stable": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam5PMk1ZQWpjYVNyYkNjYXczWEcrOHNYMTRKWXJxNFMrTUFDUXNzTnJVV3M0Wkt4NTN0OUdxWHVrbC8zTExVdE9vVHRlcnZNaUJ0NCtoRkVkMXd0Tk1hOHNDNjJib2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjM5MjYwCWZpbGU6VGVzc2VyYVN5bnRoIExhdW5jaGVyXzEuMy4xX3g2NC1zZXR1cC5leGUKYkZWWHdJRU0xWHdHR3pWMHNVSjVZaHA0bzN0QzhuOGFhSHZQK2orZGxxdXM1bUMvMFVmSURrSmRxTEtTZTl6bnhSbzRBL2MxOVlUUVIvK29kbzB0QVE9PQo=",
-      "url": "https://github.com/The-Genium007/distribution/releases/download/launcher-v1.4.0/TesseraSynth-Launcher-Setup-1.4.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam5PMk1ZQWpjYVphZk5wZENjMXZ5Slh3TmQyaVBjWncyYmI3WkNGZE5uaEtlSG91a1N0QUtRK3NzM2lCTDdsQ0lQbElERzhoOVFNRDhpdXM1U3JscXpOZlUweTVZUGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEzMDcwCWZpbGU6VGVzc2VyYVN5bnRoIExhdW5jaGVyXzEuNC4xX3g2NC1zZXR1cC5leGUKUEV0S3pFaURUZEpjQjlnVC9Fc09OZEU2THNIQVVhZ0N5ZWp5U2RZNC9GdjRLNXZoMHk3NTNBZzA1blpXbHFLSVNUSUNlVnVyOUsveG5IQXNMeVArQ2c9PQo=",
+      "url": "https://github.com/The-Genium007/distribution/releases/download/launcher-v1.4.1/TesseraSynth-Launcher-Setup-1.4.1.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam5PMk1ZQWpjYVNyYkNjYXczWEcrOHNYMTRKWXJxNFMrTUFDUXNzTnJVV3M0Wkt4NTN0OUdxWHVrbC8zTExVdE9vVHRlcnZNaUJ0NCtoRkVkMXd0Tk1hOHNDNjJib2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjM5MjYwCWZpbGU6VGVzc2VyYVN5bnRoIExhdW5jaGVyXzEuMy4xX3g2NC1zZXR1cC5leGUKYkZWWHdJRU0xWHdHR3pWMHNVSjVZaHA0bzN0QzhuOGFhSHZQK2orZGxxdXM1bUMvMFVmSURrSmRxTEtTZTl6bnhSbzRBL2MxOVlUUVIvK29kbzB0QVE9PQo=",
-      "url": "https://github.com/The-Genium007/distribution/releases/download/launcher-v1.4.0/TesseraSynth-Launcher-Setup-1.4.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam5PMk1ZQWpjYVphZk5wZENjMXZ5Slh3TmQyaVBjWncyYmI3WkNGZE5uaEtlSG91a1N0QUtRK3NzM2lCTDdsQ0lQbElERzhoOVFNRDhpdXM1U3JscXpOZlUweTVZUGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEzMDcwCWZpbGU6VGVzc2VyYVN5bnRoIExhdW5jaGVyXzEuNC4xX3g2NC1zZXR1cC5leGUKUEV0S3pFaURUZEpjQjlnVC9Fc09OZEU2THNIQVVhZ0N5ZWp5U2RZNC9GdjRLNXZoMHk3NTNBZzA1blpXbHFLSVNUSUNlVnVyOUsveG5IQXNMeVArQ2c9PQo=",
+      "url": "https://github.com/The-Genium007/distribution/releases/download/launcher-v1.4.1/TesseraSynth-Launcher-Setup-1.4.1.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam5PMk1ZQWpjYVNyYkNjYXczWEcrOHNYMTRKWXJxNFMrTUFDUXNzTnJVV3M0Wkt4NTN0OUdxWHVrbC8zTExVdE9vVHRlcnZNaUJ0NCtoRkVkMXd0Tk1hOHNDNjJib2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjM5MjYwCWZpbGU6VGVzc2VyYVN5bnRoIExhdW5jaGVyXzEuMy4xX3g2NC1zZXR1cC5leGUKYkZWWHdJRU0xWHdHR3pWMHNVSjVZaHA0bzN0QzhuOGFhSHZQK2orZGxxdXM1bUMvMFVmSURrSmRxTEtTZTl6bnhSbzRBL2MxOVlUUVIvK29kbzB0QVE9PQo=",
-      "url": "https://github.com/The-Genium007/distribution/releases/download/launcher-v1.4.0/TesseraSynth-Launcher-Setup-1.4.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam5PMk1ZQWpjYVphZk5wZENjMXZ5Slh3TmQyaVBjWncyYmI3WkNGZE5uaEtlSG91a1N0QUtRK3NzM2lCTDdsQ0lQbElERzhoOVFNRDhpdXM1U3JscXpOZlUweTVZUGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEzMDcwCWZpbGU6VGVzc2VyYVN5bnRoIExhdW5jaGVyXzEuNC4xX3g2NC1zZXR1cC5leGUKUEV0S3pFaURUZEpjQjlnVC9Fc09OZEU2THNIQVVhZ0N5ZWp5U2RZNC9GdjRLNXZoMHk3NTNBZzA1blpXbHFLSVNUSUNlVnVyOUsveG5IQXNMeVArQ2c9PQo=",
+      "url": "https://github.com/The-Genium007/distribution/releases/download/launcher-v1.4.1/TesseraSynth-Launcher-Setup-1.4.1.exe"
     }
   }
 }
