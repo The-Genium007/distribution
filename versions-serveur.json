@@ -56,6 +56,20 @@
       "notes": "https://github.com/The-Genium007/tessera-core/releases/tag/server-v0.2.0-pts.21",
       "publiee_le": "2026-12-02T16:37:25Z",
       "retiree": false
+    },
+    {
+      "version": "0.2.0-dev.24",
+      "canal": "dev",
+      "image": "ghcr.io/the-genium007/tessera-server",
+      "empreinte": "sha256:af60614276931938abcfe149800c081a49d4782e3cc878ec6693af5946b31a4e",
+      "protocole": 2,
+      "modset": "0.2.0-dev.24",
+      "migration": 64,
+      "net_a1": true,
+      "securite": true,
+      "notes": "https://github.com/The-Genium007/tessera-core/releases/tag/server-v0.2.0-dev.24",
+      "publiee_le": "2026-12-03T19:32:28Z",
+      "retiree": false
     }
   ]
 }
