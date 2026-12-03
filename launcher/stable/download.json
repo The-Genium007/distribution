@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.3.1",
-  "tag": "launcher-v1.3.1",
-  "releasedAt": "2026-11-25T20:41:00.344Z",
-  "githubRelease": "https://github.com/The-Genium007/distribution/releases/tag/launcher-v1.3.1",
-  "installerExe": "https://github.com/The-Genium007/distribution/releases/download/launcher-v1.3.1/TesseraSynth-Launcher-Setup-1.3.1.exe",
+  "version": "1.4.0",
+  "tag": "launcher-v1.4.0",
+  "releasedAt": "2026-12-03T09:12:38.701Z",
+  "githubRelease": "https://github.com/The-Genium007/distribution/releases/tag/launcher-v1.4.0",
+  "installerExe": "https://github.com/The-Genium007/distribution/releases/download/launcher-v1.4.0/TesseraSynth-Launcher-Setup-1.4.0.exe",
   "notes": "Public installer metadata. No secrets."
 }
