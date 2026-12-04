@@ -1,8 +1,8 @@
 {
   "dev": {
-    "version": "0.2.0-dev.24",
-    "client_sha": "9b655fd260c14a6cb6f0dc46325209a9ae505ad2",
-    "server_sha": "9b655fd260c14a6cb6f0dc46325209a9ae505ad2",
+    "version": "0.2.0-dev.25",
+    "client_sha": "326552f4739fb83044605e96a2c4138423d6083f",
+    "server_sha": "326552f4739fb83044605e96a2c4138423d6083f",
     "protocol_hash": "3948b96b1954f7ecb2eb1ae977fc70f2d0b59a4569c3e847f1bd34e028d5dc25"
   },
   "playtest": {
