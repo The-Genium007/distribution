@@ -1,15 +1,16 @@
 {
-  "version": "1.4.2",
-  "notes": "TesseraSynth Launcher 1.4.2 signed stable updater release.",
-  "pub_date": "2026-12-12T14:41:34.203Z",
+  "version": "1.5.0",
+  "notes": "TesseraSynth Launcher 1.5.0 signed stable updater release.",
+  "pub_date": "2026-12-14T21:13:59.463Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam5PMk1ZQWpjYWZSaDlqVS9KdVl6NEN4Y3h2YkpTQ1NVTitkdzdEdnJJa2pVOGx5YThXVWhFMEJLaGtvZzBiNC8wd2pkVWt3RjZwSEwrd3pyd0F3NWhFRUs5cVJHRWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg2NDkzCWZpbGU6VGVzc2VyYVN5bnRoIExhdW5jaGVyXzEuNC4yX3g2NC1zZXR1cC5leGUKWWk0RnN2L1JTUDQzT1l0eUlSRUFrKy8yamFSakF3MVB4amdWWWc2M3hsTzgrSjRZazdTMG9Ndmp0OTZoQ1pUdTBGWkVUWFllckczck8ySmRKWGQvQ3c9PQo=",
-      "url": "https://github.com/The-Genium007/distribution/releases/download/launcher-v1.4.2/TesseraSynth-Launcher-Setup-1.4.2.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam5PMk1ZQWpjYWI0L0JGa1NVNFcrWE1uQXJsTnVXV2ZWMnVINzFJZWZNOFk4bmNEUTVuclduVXR2M0xKb01DK0dwRk4yMXI3bHhERTcvQjh6czJXWHVuVmV6Sk9FNXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgyODM5CWZpbGU6VGVzc2VyYVN5bnRoIExhdW5jaGVyXzEuNS4wX3g2NC1zZXR1cC5leGUKK1VzQ1B5NElwL0tJbmRySmVsR01wT0d5UWY0OVljNjZlRzhReUw0TC91eVNSdFN5cndrcDdMYktueHMrL0hrZTBUbi9FZ09IdFprWHlRQjNDNlZQRFE9PQo=",
+      "url": "https://github.com/The-Genium007/distribution/releases/download/launcher-v1.5.0/TesseraSynth-Launcher-Setup-1.5.0.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam5PMk1ZQWpjYWZSaDlqVS9KdVl6NEN4Y3h2YkpTQ1NVTitkdzdEdnJJa2pVOGx5YThXVWhFMEJLaGtvZzBiNC8wd2pkVWt3RjZwSEwrd3pyd0F3NWhFRUs5cVJHRWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg2NDkzCWZpbGU6VGVzc2VyYVN5bnRoIExhdW5jaGVyXzEuNC4yX3g2NC1zZXR1cC5leGUKWWk0RnN2L1JTUDQzT1l0eUlSRUFrKy8yamFSakF3MVB4amdWWWc2M3hsTzgrSjRZazdTMG9Ndmp0OTZoQ1pUdTBGWkVUWFllckczck8ySmRKWGQvQ3c9PQo=",
-      "url": "https://github.com/The-Genium007/distribution/releases/download/launcher-v1.4.2/TesseraSynth-Launcher-Setup-1.4.2.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam5PMk1ZQWpjYWI0L0JGa1NVNFcrWE1uQXJsTnVXV2ZWMnVINzFJZWZNOFk4bmNEUTVuclduVXR2M0xKb01DK0dwRk4yMXI3bHhERTcvQjh6czJXWHVuVmV6Sk9FNXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjgyODM5CWZpbGU6VGVzc2VyYVN5bnRoIExhdW5jaGVyXzEuNS4wX3g2NC1zZXR1cC5leGUKK1VzQ1B5NElwL0tJbmRySmVsR01wT0d5UWY0OVljNjZlRzhReUw0TC91eVNSdFN5cndrcDdMYktueHMrL0hrZTBUbi9FZ09IdFprWHlRQjNDNlZQRFE9PQo=",
+      "url": "https://github.com/The-Genium007/distribution/releases/download/launcher-v1.5.0/TesseraSynth-Launcher-Setup-1.5.0.exe"
     }
-  }
+  },
+  "plancher": "1.5.0"
 }
