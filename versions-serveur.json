@@ -214,6 +214,21 @@
       "publiee_le": "2026-12-16T08:30:15Z",
       "retiree": false,
       "jeu": "3.0.88.65183"
+    },
+    {
+      "version": "1.1.0-dev.1",
+      "canal": "dev",
+      "image": "ghcr.io/the-genium007/tessera-server",
+      "empreinte": "sha256:c97fb64ec06fc65397cba4574f8916292b36ecdd68cef5a286a9796be6c1c540",
+      "protocole": 2,
+      "modset": "1.1.0-dev.1",
+      "migration": 85,
+      "net_a1": true,
+      "securite": false,
+      "notes": "https://github.com/The-Genium007/tessera-core/releases/tag/server-v1.1.0-dev.1",
+      "publiee_le": "2026-12-16T10:48:41Z",
+      "retiree": false,
+      "jeu": "3.0.88.65183"
     }
   ]
 }
