@@ -1,15 +1,15 @@
 {
-  "version": "1.7.0",
-  "notes": "TesseraSynth Launcher 1.7.0 signed stable updater release.",
-  "pub_date": "2027-01-01T09:50:36.828Z",
+  "version": "1.7.1",
+  "notes": "TesseraSynth Launcher 1.7.1 signed stable updater release.",
+  "pub_date": "2027-01-01T10:35:39.462Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam5PMk1ZQWpjYWUwTjVuMDF0ZzVjOTFJLzNldXpCd01OYTFVK2taVXQ3Q0xWS3Z0a3FiUEZlNmFXWVkva2hHN2ZYbjJ2TERBUmJDT1RrNkhxKzQ3bnA4YlpoMDRRandVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk3MDM2CWZpbGU6VGVzc2VyYVN5bnRoIExhdW5jaGVyXzEuNy4wX3g2NC1zZXR1cC5leGUKWFI4UndVRjNMQkZ2a3ArUzcxY3NHbDdLdUdKai9WVTM2NE0rTC9zN1dHTnZhWlNSd2FsSUxkODlIdW5wMlE2SkMycXpGRnR0VFM3TmN4dTFrcTYzQnc9PQo=",
-      "url": "https://dl.tesserasynth.net/launcher-v1.7.0/TesseraSynth-Launcher-Setup-1.7.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam5PMk1ZQWpjYVl3aEV0WDNLSit1WWE5VUFuVnVUcElralFTTnNCWFl6bUFMSnoxb1FabG5KNitxZDRlQ0d5L3FieGNnRWNIQWhyanBJT3Rma3RBUjgySVQzbFNmaGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk5NzM5CWZpbGU6VGVzc2VyYVN5bnRoIExhdW5jaGVyXzEuNy4xX3g2NC1zZXR1cC5leGUKaEJDRlk2TkM4aHdUUTNZUFdra25rNVJrdWZuRWdLaGJUM3cveDFFSEtpSVpwRWJXMm5TcEliSEh6bG9pYzBUL2RhVWpPK3pPekR1cWludXk2QUd5Q0E9PQo=",
+      "url": "https://dl.tesserasynth.net/launcher-v1.7.1/TesseraSynth-Launcher-Setup-1.7.1.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam5PMk1ZQWpjYWUwTjVuMDF0ZzVjOTFJLzNldXpCd01OYTFVK2taVXQ3Q0xWS3Z0a3FiUEZlNmFXWVkva2hHN2ZYbjJ2TERBUmJDT1RrNkhxKzQ3bnA4YlpoMDRRandVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk3MDM2CWZpbGU6VGVzc2VyYVN5bnRoIExhdW5jaGVyXzEuNy4wX3g2NC1zZXR1cC5leGUKWFI4UndVRjNMQkZ2a3ArUzcxY3NHbDdLdUdKai9WVTM2NE0rTC9zN1dHTnZhWlNSd2FsSUxkODlIdW5wMlE2SkMycXpGRnR0VFM3TmN4dTFrcTYzQnc9PQo=",
-      "url": "https://dl.tesserasynth.net/launcher-v1.7.0/TesseraSynth-Launcher-Setup-1.7.0.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSam5PMk1ZQWpjYVl3aEV0WDNLSit1WWE5VUFuVnVUcElralFTTnNCWFl6bUFMSnoxb1FabG5KNitxZDRlQ0d5L3FieGNnRWNIQWhyanBJT3Rma3RBUjgySVQzbFNmaGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk5NzM5CWZpbGU6VGVzc2VyYVN5bnRoIExhdW5jaGVyXzEuNy4xX3g2NC1zZXR1cC5leGUKaEJDRlk2TkM4aHdUUTNZUFdra25rNVJrdWZuRWdLaGJUM3cveDFFSEtpSVpwRWJXMm5TcEliSEh6bG9pYzBUL2RhVWpPK3pPekR1cWludXk2QUd5Q0E9PQo=",
+      "url": "https://dl.tesserasynth.net/launcher-v1.7.1/TesseraSynth-Launcher-Setup-1.7.1.exe"
     }
   }
 }

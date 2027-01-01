@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.7.0",
-  "tag": "launcher-v1.7.0",
-  "releasedAt": "2027-01-01T09:50:36.828Z",
-  "installerExe": "https://dl.tesserasynth.net/launcher-v1.7.0/TesseraSynth-Launcher-Setup-1.7.0.exe",
+  "version": "1.7.1",
+  "tag": "launcher-v1.7.1",
+  "releasedAt": "2027-01-01T10:35:39.462Z",
+  "installerExe": "https://dl.tesserasynth.net/launcher-v1.7.1/TesseraSynth-Launcher-Setup-1.7.1.exe",
   "notes": "Public installer metadata. No secrets."
 }
